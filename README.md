@@ -30,13 +30,19 @@ Then run the _main()_ cell (or run all) and then follow the steps asked by the p
 Loaded 1000 games.
 
 What would you like to do?
+ 
   1 - See the top 10 most accessible games in a genre
+  
   2 - Find games that fit me (my age, platform, budget, languages)
+  
   q - Quit
+
 Your choice: 1
 
 Genres: Action, Adventure, Casual, Early Access, Free To Play, Indie, Massively Multiplayer, RPG, Racing, Simulation, Sports, Strategy
+
 Enter a genre: Casual
+
 Checking 10 games on CheapShark...
 
 Top 10 most accessible 'Casual' games (out of 146)
