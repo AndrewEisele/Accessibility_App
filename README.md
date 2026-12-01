@@ -53,11 +53,16 @@ Game                                   Score    Price   Lowest  Bonus
 
 ## AI Use Disclosure
 I used AI tools while completing this work: Yes
+
 If yes:
 Tools used (include all): Claude AI, ChatGPT
+
 What I asked AI for (1-2 lines): I asked AI how to use some functions I didn't know to complete some functions so they could work correctly. I also asked AI to help me debug problems in my code.
+
 What I added, changed, or fixed in the AI's output (1-2 lines): In the AI's output, I changed some of it to make more sense with what I wanted my program to output and fixed some of the mistakes that it made.
+
 What I designed and wrote entirely myself (1-2 lines): I designed every function and class, but didn't design all of the setup cells. In terms of writing the code, I wrote the code for the most part, only with some help from AI in taking the code to the next level and helping debug the code I wrote.
+
 I understand every line of code I am submitting: Yes
 
 ## Author
