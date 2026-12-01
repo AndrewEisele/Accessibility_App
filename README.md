@@ -38,7 +38,7 @@ Checking 10 games on CheapShark...
 
 Top 10 most accessible 'Casual' games (out of 146)
 
- #  Game                                   Score    Price   Lowest  Bonus
+Game                                   Score    Price   Lowest  Bonus
 --------------------------------------------------------------------------
  1  Dota Underlords                         10.0     Free        -       
  2  Garry's Mod                              9.8    $5.99    $2.49       
