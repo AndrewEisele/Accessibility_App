@@ -7,7 +7,7 @@ Accessibility App helps Steam game customers select which game to buy off of the
 
 ## What it does
 My app answers three questions:
-1. **Average Accessibility Score:** Which genre has the highest average accessibility score
+1. **Average Accessibility Score:** Which genre has the highest average accessibility score?
   - My program solves this question by grouping the genre scores together, averaging them, and sorting them from highest to lowest. Finally, it prints out the list and rounds it to two decimal places.
 2. **Most Accessible Game:** What is the single most accessible game in a given category?
   - My program solves this question by first setting genre equal to a given genre (genre = "Racing"). Then, using in_genre, it sorts the list of games into lists of games by genre. Then, it sorts each new genre list by accessibility score and puts it in descending order. Finally, using ranked.iloc[0], it finds the most accessible game. 
